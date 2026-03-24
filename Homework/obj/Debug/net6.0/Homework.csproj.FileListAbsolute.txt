@@ -1,0 +1,15 @@
+/Users/kostya/Desktop/Projects/Homework/Homework/bin/Debug/net6.0/Homework
+/Users/kostya/Desktop/Projects/Homework/Homework/bin/Debug/net6.0/Homework.deps.json
+/Users/kostya/Desktop/Projects/Homework/Homework/bin/Debug/net6.0/Homework.runtimeconfig.json
+/Users/kostya/Desktop/Projects/Homework/Homework/bin/Debug/net6.0/Homework.dll
+/Users/kostya/Desktop/Projects/Homework/Homework/bin/Debug/net6.0/Homework.pdb
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.csproj.AssemblyReference.cache
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.AssemblyInfoInputs.cache
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.AssemblyInfo.cs
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.csproj.CoreCompileInputs.cache
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.dll
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/refint/Homework.dll
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.pdb
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/Homework.genruntimeconfig.cache
+/Users/kostya/Desktop/Projects/Homework/Homework/obj/Debug/net6.0/ref/Homework.dll
